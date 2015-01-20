@@ -1,3 +1,21 @@
+
+The Pivotal Tracker
+[API]( https://www.pivotaltracker.com/help/api/rest/v5 ) page
+describes the curl commands you can use.
+The API token in the profile page will be cached in a
+config file and used in all the curl commands.
+
+Example commands:
+
+```bash
+curl --header "X-TrackerToken:$TOKEN" \
+     "https://www.pivotaltracker.com/services/v5/projects"
+```
+
+Use `jq .` as a formatter for the JSON output.
+
+----
+
 Possible commands for `pt` tool:
 
 ```bash
